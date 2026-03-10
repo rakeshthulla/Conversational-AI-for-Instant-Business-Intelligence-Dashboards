@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+google-generativeai
+sqlalchemy
+openpyxl
+kaleido
+python-dotenv
